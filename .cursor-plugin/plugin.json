@@ -1,0 +1,26 @@
+{
+  "name": "caldrin-search",
+  "displayName": "Caldrin Search",
+  "version": "1.0.60",
+  "description": "Research keywords and competitors, audit sites, track rankings and AI visibility, and use connected Search Console data from your AI assistant.",
+  "author": {
+    "name": "Caldrin",
+    "url": "https://caldrin.co"
+  },
+  "homepage": "https://caldrin.co/search",
+  "repository": "https://github.com/ankurmans/caldrin-search-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "keyword-research",
+    "competitor-research",
+    "site-audit",
+    "backlinks",
+    "search-console",
+    "rank-tracking",
+    "local-seo"
+  ],
+  "logo": "assets/icon.png",
+  "skills": "skills",
+  "mcpServers": "mcp.json"
+}
